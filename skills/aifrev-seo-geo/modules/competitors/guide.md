@@ -256,4 +256,4 @@ Use a visible FAQ when it answers real buyer questions. Consult the [structured 
 
 Use [site architecture](../site-architecture/guide.md) for the comparison hub, [copywriting](../copywriting/guide.md) for page wording, [technical search checks](../seo-audit/guide.md) for discoverability and [conversion review](../cro/guide.md) for a next action that matches the recommendation. Large-scale generation is optional and requires distinct, evidenced decisions for each destination.
 
-[Return to AIfRev SEO/GEO](../../SKILL.md) · Adapted from Corey Haines’s marketingskills, competitors 2.3.0. [MIT license](LICENSE)
+[Return to AIfRev Search Kit · SEO/GEO](../../SKILL.md) · Adapted from Corey Haines’s marketingskills, competitors 2.3.0. [MIT license](LICENSE)

@@ -179,4 +179,4 @@ When recommending experiments, consider tests for:
 - Use [form guidance](references/form.md) when a submission stalls. If enrichment controls routing, retain a valid submission, bound the lookup wait and give a useful fallback when qualification is unknown. An optional [external inbound-routing reference](https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/references/inbound-routing.md) covers the integration.
 - If a specialized A/B testing resource is available, consult it for allocation and power calculations. Record the limits of the available conversion data.
 
-[Return to AIfRev SEO/GEO](../../SKILL.md) · Adapted from Corey Haines’s marketingskills, cro 2.0.3. [MIT license](LICENSE)
+[Return to AIfRev Search Kit · SEO/GEO](../../SKILL.md) · Adapted from Corey Haines’s marketingskills, cro 2.0.3. [MIT license](LICENSE)

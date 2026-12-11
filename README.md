@@ -1,12 +1,12 @@
-# AIfRev Search Kit · SEO / GEO
+# AIfRev Search Kit · SEO/GEO
 
-A Codex skill for auditing websites, planning useful content, sharing open-source examples and measuring where AI answers actually link. Built by [AIfRev LAB](https://aifrev.com/).
+A Codex skill for auditing websites, planning useful content, sharing open-source examples and measuring where AI answers actually link. Built by [AIfRev LAB](https://aifrev.com/). [Official project page](https://aifrev.com/work/aifrev-search-kit/)
 
-一个可独立安装的 SEO / GEO 技能包。从用户的问题出发，检查官网是否提供了可核实的案例，再分别统计 AI 回答引用了官网、指定案例页、代码仓库还是社交帖子。
+一个可独立安装的 SEO/GEO 技能包。从用户的问题出发，检查官网是否提供了可核实的案例，再分别统计 AI 回答引用了官网、指定案例页、代码仓库还是社交帖子。
 
 ## Install
 
-Copy the complete [aifrev-seo-geo](skills/aifrev-seo-geo/) folder into your project's `.agents/skills/` directory. In Codex, invoke `$aifrev-seo-geo` with the page, question and deliverable you want to investigate. The skill opens the relevant guides for the task. [Skill entry](skills/aifrev-seo-geo/SKILL.md) · [Codex skills documentation](https://developers.openai.com/codex/skills/)
+Clone or download the [GitHub repository](https://github.com/Tmmy-inter/aifrev-search-kit-seo-geo). Copy the complete [aifrev-seo-geo](skills/aifrev-seo-geo/) folder into your project's `.agents/skills/` directory. In Codex, invoke `$aifrev-seo-geo` with the page, question and deliverable you want to investigate. The skill opens the relevant guides for the task. [Skill entry](skills/aifrev-seo-geo/SKILL.md) · [Codex skills documentation](https://developers.openai.com/codex/skills/)
 
 | Task | What you get |
 | --- | --- |
@@ -35,7 +35,7 @@ To use the source-reader subagent, place [aifrev_source_reader.toml](skills/aifr
 
 ## 中文快速使用
 
-把整个 `skills/aifrev-seo-geo/` 文件夹复制到项目的 `.agents/skills/` 里，在 Codex 输入 `$aifrev-seo-geo`，接着写明网址、想解决的问题和希望拿到的结果。上面的两条 Python 命令可以离线检查示例。实际测量时，请用观察到的回答和真实来源链接替换模拟数据。访问量、询盘和销售结果需要另行验证。
+从[官网项目页](https://aifrev.com/work/aifrev-search-kit/)下载并解压 ZIP，把整个 `skills/aifrev-seo-geo/` 文件夹复制到项目的 `.agents/skills/` 里，在 Codex 输入 `$aifrev-seo-geo`，接着写明网址、想解决的问题和希望拿到的结果。上面的两条 Python 命令可以离线检查示例。实际测量时，请用观察到的回答和真实来源链接替换模拟数据。访问量、询盘和销售结果需要另行验证。
 
 ## License and credits
 

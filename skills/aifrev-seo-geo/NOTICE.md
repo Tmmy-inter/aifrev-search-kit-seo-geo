@@ -1,6 +1,6 @@
 # Credits and license
 
-AIfRev Search Kit is maintained by [AIfRev LAB](https://aifrev.com/) and distributed under the [MIT license](LICENSE).
+AIfRev Search Kit · SEO/GEO is maintained by [AIfRev LAB](https://aifrev.com/) and distributed under the [MIT license](LICENSE).
 
 AIfRev LAB created the unified workflow, the three applied guides, two offline Python utilities, synthetic examples and the optional source-reader agent definition.
 

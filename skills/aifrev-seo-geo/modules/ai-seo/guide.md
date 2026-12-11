@@ -236,4 +236,4 @@ If the example is incomplete, use [content strategy](../content-strategy/guide.m
 
 Avoid mass-producing near-duplicate pages, fabricated awards and reviews, undisclosed promotion, manipulative keyword repetition and fabricated numerical benefits. Keep implementation and publication within the user’s instructions.
 
-Adapted for AIfRev LAB from Corey Haines’s AI SEO module. The [MIT license](LICENSE) and source credits travel with this module. Return to [AIfRev SEO / GEO](../../SKILL.md).
+Adapted for AIfRev LAB from Corey Haines’s AI SEO module. The [MIT license](LICENSE) and source credits travel with this module. Return to [AIfRev Search Kit · SEO/GEO](../../SKILL.md).

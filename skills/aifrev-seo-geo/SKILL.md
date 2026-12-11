@@ -3,7 +3,7 @@ name: aifrev-seo-geo
 description: Use the AIfRev LAB SEO and GEO workflow for website audits, page architecture, structured data, editorial planning, comparisons, conversion copy, open-source distribution and measurement of AI citations to official pages.
 ---
 
-# AIfRev Search Kit
+# AIfRev Search Kit · SEO/GEO
 
 Help a person find the right official page, verify a claim there, and take the intended next action. Start from the task the user actually requested. For a single issue, open the relevant guide and give the finding or deliverable directly. For work spanning several disciplines, carry the same buyer question, official page, supporting evidence, next action and verification through the selected guides. Most requests need only a few of them.
 
