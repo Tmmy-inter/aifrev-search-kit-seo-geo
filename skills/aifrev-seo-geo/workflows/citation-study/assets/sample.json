@@ -1,0 +1,42 @@
+{
+  "targets": {
+    "site": ["https://studio.example"],
+    "page": ["https://studio.example/work/story-lab/"],
+    "repo": ["https://github.com/example-org/story-lab"],
+    "social": ["https://social.example/studio/posts/32"]
+  },
+  "questions": {
+    "openings": {"kind": "case", "text": "How can I turn one note about a train journey into five different story openings?"},
+    "named": {"kind": "brand", "text": "Where does Example Studio demonstrate Story Lab?"}
+  },
+  "observations": [
+    {
+      "id": "a1", "wave": "baseline", "platform": "Synthetic Search", "locale": "en-US",
+      "time": "2026-01-01T08:00:00+00:00", "question": "openings", "mention": true, "urls": []
+    },
+    {
+      "id": "a2", "wave": "baseline", "platform": "Synthetic Search", "locale": "en-US",
+      "time": "2026-01-01T09:00:00+00:00", "question": "openings", "mention": false,
+      "urls": ["https://github.com/example-org/story-lab/blob/main/guide.md", "https://github.com/example-org/story-lab/"]
+    },
+    {
+      "id": "a3", "wave": "baseline", "platform": "Synthetic Search", "locale": "en-US",
+      "time": "2026-01-01T10:00:00+00:00", "question": "openings", "unavailable": "Sources panel failed to load"
+    },
+    {
+      "id": "a4", "wave": "baseline", "platform": "Synthetic Search", "locale": "en-US",
+      "time": "2026-01-01T11:00:00+00:00", "question": "named", "mention": true,
+      "urls": ["https://studio.example/"]
+    },
+    {
+      "id": "b1", "wave": "follow-up", "platform": "Synthetic Search", "locale": "en-US",
+      "time": "2026-02-01T08:00:00+00:00", "question": "openings", "mention": true,
+      "urls": ["https://studio.example/work/story-lab/", "https://studio.example/work/story-lab?utm_source=demo", "https://studio.example/guide", "https://social.example/studio/posts/32?utm_source=demo"]
+    },
+    {
+      "id": "b2", "wave": "follow-up", "platform": "Synthetic Search", "locale": "en-US",
+      "time": "2026-02-01T09:00:00+00:00", "question": "openings", "mention": false,
+      "urls": ["https://studio.example.unrelated.example/", "https://github.com/example-org/story-lab-fork", "https://social.example/studio/posts/321"]
+    }
+  ]
+}

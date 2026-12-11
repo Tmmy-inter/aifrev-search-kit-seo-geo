@@ -1,0 +1,4 @@
+interface:
+  display_name: "AIfRev Search Kit · SEO / GEO"
+  short_description: "Website SEO, open-source distribution and AI citation tracking"
+  default_prompt: "Use $aifrev-seo-geo to assess a website and trace a buyer question from discovery to evidence and action."
