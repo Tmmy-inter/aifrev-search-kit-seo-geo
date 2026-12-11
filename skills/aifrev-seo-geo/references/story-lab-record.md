@@ -1,5 +1,7 @@
 # Story Lab · From reader question to citation study
 
+A worked example by [AIfRev LAB](https://aifrev.com/work/aifrev-search-kit/).
+
 This fictional exercise follows Example Studio, the maker of Story Lab. All study data and destinations are illustrative. The real-world step would be to replace these inputs with verified public materials.
 
 ## What the editor can show

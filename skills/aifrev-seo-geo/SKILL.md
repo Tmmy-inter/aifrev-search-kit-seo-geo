@@ -5,6 +5,8 @@ description: Use the AIfRev LAB SEO and GEO workflow for website audits, page ar
 
 # AIfRev Search Kit · SEO/GEO
 
+Maintained by [AIfRev LAB](https://aifrev.com/work/aifrev-search-kit/). [Module authors and licenses](NOTICE.md)
+
 Help a person find the right official page, verify a claim there, and take the intended next action. Start from the task the user actually requested. For a single issue, open the relevant guide and give the finding or deliverable directly. For work spanning several disciplines, carry the same buyer question, official page, supporting evidence, next action and verification through the selected guides. Most requests need only a few of them.
 
 ## Choose the guide by the decision

@@ -27,7 +27,7 @@ python3 workflows/citation-study/scripts/summarize.py workflows/citation-study/a
 
 The first fixture deliberately points its canonical URL at the mirror. Look for `canonical_differs_from_expected` in the review list. In the second fixture, two baseline answers are observable, one cites the repository and neither cites the official site. A third attempt is unavailable. Duplicate links to the same channel count once per answer. [HTML review](skills/aifrev-seo-geo/workflows/site-review/guide.md) · [Citation study and input format](skills/aifrev-seo-geo/workflows/citation-study/guide.md)
 
-For a worked example, follow the fictional Story Lab project from one note about a train journey to five possible story openings and a controlled citation study. [Worked example](skills/aifrev-seo-geo/references/story-lab-record.md) · [English and Chinese social drafts](skills/aifrev-seo-geo/workflows/open-distribution/references/studio-example.md)
+The fictional Story Lab case starts with one note about a train journey. Compare five story openings, then use the sample answers to distinguish a brand mention, a GitHub link and a citation to the official case page. [Story Lab worked example and citation study](skills/aifrev-seo-geo/references/story-lab-record.md) · [English and Chinese social drafts](skills/aifrev-seo-geo/workflows/open-distribution/references/studio-example.md)
 
 ## Optional source reader
 
